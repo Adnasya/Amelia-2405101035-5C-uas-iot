@@ -1,0 +1,18 @@
+[
+    {
+        "id": "6e2a1d9524d0a94b",
+        "type": "debug",
+        "z": "6d388353ceb83759",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 440,
+        "y": 280,
+        "wires": []
+    }
+]
